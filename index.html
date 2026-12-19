@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8f7fc"><title>Macha Temp Mail</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="brand-icon">✉</span> macha<span>mail</span></a>
+  <div class="header-right"><span id="status" class="status"><i></i> Menghubungkan</span><button id="soundBtn" class="icon-btn" title="Suara notifikasi">🔔</button></div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div class="eyebrow">YOUR TEMPORARY INBOX</div><h1>Email sementara,<br><span>lebih simpel.</span></h1>
+    <p class="sub">Terima email online tanpa membuat akun. Inbox ini akan kedaluwarsa otomatis.</p>
+  </section>
+  <section class="address-card">
+    <div class="card-label"><span>ALAMAT EMAIL AKTIF</span><span class="live"><b></b> LIVE INBOX</span></div>
+    <div class="address-line"><input id="username" maxlength="40" autocomplete="off" spellcheck="false" aria-label="Username email"><span class="at">@</span>
+      <select id="domain" aria-label="Pilih domain"><option>machastore.web.id</option><option>majastore.web.id</option></select>
+    </div>
+    <div class="address-actions"><button class="btn primary" id="copyBtn">▣ Copy alamat</button><button class="btn" id="newBtn">✦ Acak alamat</button><button class="btn" id="refreshBtn">↻ Refresh</button><button class="btn danger" id="clearBtn">⌫ Hapus inbox</button></div>
+    <div class="address-foot"><span id="expires">Email tersimpan sementara</span><span>Auto-refresh <b id="pollLabel">10 detik</b></span></div>
+  </section>
+  <section class="inbox-card">
+    <div class="inbox-head"><div><h2>Inbox kamu <span id="count" class="count">0</span></h2><p>Email yang masuk akan tampil di sini.</p></div><button id="refreshSmall" class="icon-btn" title="Refresh inbox">↻</button></div>
+    <div id="loading" class="loading"><span class="spinner"></span> Memeriksa email…</div>
+    <div id="empty" class="empty"><div class="empty-art">✉️</div><h3>Belum ada email</h3><p>Inbox sedang menunggu pesan masuk.<br>Halaman ini akan memeriksa email secara otomatis.</p></div>
+    <div id="messages" class="messages"></div>
+  </section>
+  <p class="privacy">✧ Email sementara dapat diakses siapa pun yang mengetahui alamatnya. Hindari menggunakannya untuk akun penting, reset password, atau data sensitif.</p>
+</main>
+<footer>Made with <span>♥</span> by Macha · Temporary Email</footer>
+<div id="toast" class="toast"></div>
+<div id="modal" class="modal" aria-hidden="true"><div class="modal-panel"><div class="modal-head"><div><div class="modal-kicker">EMAIL MESSAGE</div><h2 id="mailSubject">Email</h2></div><button id="closeModal" class="icon-btn">×</button></div><div id="mailMeta" class="mail-meta"></div><div id="mailBody" class="mail-body"></div><div class="modal-actions"><button id="deleteMessage" class="btn danger">Hapus pesan</button><button id="closeBottom" class="btn primary">Tutup</button></div></div></div>
+<script src="app.js"></script>
+</body></html>
